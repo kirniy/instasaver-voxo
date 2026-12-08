@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kirniy.github.io/instasaver-voxo/sitemap.xml
+Sitemap: https://insta.kirniy.dev/sitemap.xml
