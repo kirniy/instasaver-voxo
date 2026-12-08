@@ -2,11 +2,12 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Скачать Reels, TikTok, YouTube и Pinterest в Telegram | Instasaver • VOXO</title>
-  <meta name="description" content="Скачивайте Instagram Reels и карусели до 20 слайдов, TikTok без водяного знака, YouTube Shorts, X, Threads и Pinterest прямо в Telegram. Чистое видео без подписи, оригинал файлом, ZIP и звук mp3." />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Скачать рилс, видео из ТикТок и Shorts в Telegram | Instasaver • VOXO</title>
+  <meta name="description" content="Бесплатный бот в Telegram: скачать рилс и карусели из Инстаграма, видео из ТикТок без водяного знака, YouTube Shorts, Pinterest, X и Threads. Видео без рекламной подписи, оригинал файлом, ZIP и звук mp3." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="theme-color" content="#060A14" />
+  <meta name="format-detection" content="telephone=no" />
   <link rel="canonical" href="https://insta.kirniy.dev/" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
@@ -16,125 +17,96 @@
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:site_name" content="Instasaver • VOXO" />
   <meta property="og:url" content="https://insta.kirniy.dev/" />
-  <meta property="og:title" content="Скачать Reels, TikTok, YouTube и Pinterest без мусора | Instasaver • VOXO" />
-  <meta property="og:description" content="Чистое видео без рекламной подписи, оригинал файлом, ZIP-архив карусели и звук mp3 в один тап." />
+  <meta property="og:title" content="Скачать рилс, ТикТок и Shorts в Telegram без мусора | Instasaver • VOXO" />
+  <meta property="og:description" content="Бесплатный бот в Telegram: скачать рилс и карусели из Инстаграма, видео из ТикТок без водяного знака, YouTube Shorts, Pinterest, X и Threads. Видео без рекламной подписи, оригинал файлом, ZIP и звук mp3." />
   <meta property="og:image" content="https://insta.kirniy.dev/assets/og-cover.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Instasaver • VOXO: бот для скачивания видео и фото в Telegram" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Скачать рилс, ТикТок и Shorts в Telegram без мусора | Instasaver • VOXO" />
+  <meta name="twitter:description" content="Бесплатный бот в Telegram: скачать рилс и карусели из Инстаграма, видео из ТикТок без водяного знака, YouTube Shorts, Pinterest, X и Threads. Видео без рекламной подписи, оригинал файлом, ZIP и звук mp3." />
   <meta name="twitter:image" content="https://insta.kirniy.dev/assets/og-cover.jpg" />
+  <meta name="twitter:image:alt" content="Instasaver • VOXO: бот для скачивания видео и фото в Telegram" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/hero-tokyo.webp" type="image/webp" fetchpriority="high" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800&family=Onest:wght@400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "name": "Instasaver • VOXO",
-        "alternateName": "@instasaver_kirniy_bot",
-        "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Telegram, iOS, Android, macOS, Windows, Web",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB" },
-        "url": "https://t.me/instasaver_kirniy_bot?start=site_main",
-        "description": "Telegram-бот для скачивания Instagram Reels и каруселей, TikTok без водяного знака, YouTube Shorts, X, Threads и Pinterest."
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Какие площадки поддерживает Instasaver • VOXO?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Instagram (Reels, посты, карусели до 20 слайдов), TikTok без водяного знака, YouTube и Shorts, X/Twitter, Threads, Pinterest, Reddit, VK и ещё 1800+ сайтов." }
-          },
-          {
-            "@type": "Question",
-            "name": "Почему видео приходит без подписи?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Чтобы его можно было сразу переслать в любой чат без рекламного хвоста. Полный текст поста, автор и кнопка «Звук mp3» приходят отдельной карточкой." }
-          },
-          {
-            "@type": "Question",
-            "name": "Как настроить скачивание в 1 тап через «Поделиться»?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Отправьте команду /quick — бот настроит Быструю команду на iPhone, системную кнопку «Поделиться» на Android без Google Play или закладку на ПК." }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://insta.kirniy.dev/#org","name":"VOXO","url":"https://insta.kirniy.dev/","logo":"https://insta.kirniy.dev/assets/icon-512.png","sameAs":["https://t.me/instasaver_kirniy_bot"]},{"@type":"WebSite","@id":"https://insta.kirniy.dev/#website","name":"Instasaver • VOXO","alternateName":"Instasaver","url":"https://insta.kirniy.dev/","inLanguage":"ru","publisher":{"@id":"https://insta.kirniy.dev/#org"}},{"@type":"WebPage","@id":"https://insta.kirniy.dev/#webpage","url":"https://insta.kirniy.dev/","name":"Скачать рилс, видео из ТикТок и Shorts в Telegram | Instasaver • VOXO","description":"Бесплатный бот в Telegram: скачать рилс и карусели из Инстаграма, видео из ТикТок без водяного знака, YouTube Shorts, Pinterest, X и Threads. Видео без рекламной подписи, оригинал файлом, ZIP и звук mp3.","inLanguage":"ru","isPartOf":{"@id":"https://insta.kirniy.dev/#website"},"about":{"@id":"https://insta.kirniy.dev/#app"},"dateModified":"2026-12-08","primaryImageOfPage":"https://insta.kirniy.dev/assets/og-cover.jpg"},{"@type":["SoftwareApplication","WebApplication"],"@id":"https://insta.kirniy.dev/#app","name":"Instasaver • VOXO","alternateName":["@instasaver_kirniy_bot","Instasaver VOXO"],"applicationCategory":"MultimediaApplication","applicationSubCategory":"Telegram-бот","operatingSystem":"Telegram: iOS, Android, macOS, Windows, Web","browserRequirements":"Нужен аккаунт Telegram","inLanguage":"ru","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"RUB","availability":"https://schema.org/InStock","url":"https://t.me/instasaver_kirniy_bot"},"url":"https://insta.kirniy.dev/","installUrl":"https://t.me/instasaver_kirniy_bot","sameAs":["https://t.me/instasaver_kirniy_bot"],"image":"https://insta.kirniy.dev/assets/icon-512.png","screenshot":"https://insta.kirniy.dev/assets/og-cover.jpg","description":"Бесплатный Telegram-бот: отправьте ссылку на Instagram Reels, пост или карусель, TikTok, YouTube Shorts, Pinterest, X или Threads и получите видео или фото в чате.","featureList":["Instagram: Reels, посты, фото и карусели до 20 слайдов","TikTok: HD без водяного знака и фото-слайдшоу","YouTube и Shorts","Pinterest: видео-пины, GIF и картинки","X/Twitter и Threads: видео, GIF, треды","Режимы: видео, оригинал файлом, ZIP-архив, звук mp3","Скачивание в 1 тап из меню «Поделиться» (команда /quick)"],"publisher":{"@id":"https://insta.kirniy.dev/#org"}},{"@type":"FAQPage","@id":"https://insta.kirniy.dev/#faq","inLanguage":"ru","mainEntity":[{"@type":"Question","name":"Как скачать рилс или видео из Инстаграма в Телеграм?","acceptedAnswer":{"@type":"Answer","text":"Скопируйте ссылку на Reels или пост и отправьте её боту @instasaver_kirniy_bot. Через пару секунд он пришлёт видео без рекламной подписи, оригинал файлом и карточку с текстом поста. В одном сообщении можно отправить до 5 ссылок."}},{"@type":"Question","name":"С каких сайтов бот скачивает видео и фото?","acceptedAnswer":{"@type":"Answer","text":"Instagram (Reels, посты, фото и смешанные карусели до 20 слайдов), TikTok (HD без водяного знака и фото-слайдшоу), YouTube и Shorts, Pinterest, X/Twitter (видео, GIF, треды и цитаты), Threads, VK, Reddit и ещё более 1800 сайтов. Повторные ссылки отдаются мгновенно из кэша."}},{"@type":"Question","name":"Бот бесплатный?","acceptedAnswer":{"@type":"Answer","text":"Да, бот бесплатный. Подписка не нужна, рекламных подписей под видео нет, спам-рассылок в личку тоже."}},{"@type":"Question","name":"Чем отличаются режимы «Видео», «Оригинал», «ZIP» и «Звук»?","acceptedAnswer":{"@type":"Answer","text":"Режим определяет, в каком виде приходит ответ, и переключается командой /settings. «Видео»: просмотр в чате и непережатый оригинал файлом. «Оригинал»: только исходный файл документом. «ZIP»: вся карусель и caption.txt одним архивом. «Звук»: mp3 с заполненными тегами автора и трека."}},{"@type":"Question","name":"Почему видео приходит без подписи?","acceptedAnswer":{"@type":"Answer","text":"Чтобы его можно было сразу переслать в любой чат без рекламного хвоста «Скачано в @...». Текст поста, автор и кнопка «Звук mp3» приходят отдельной карточкой. Файлы называются по автору и посту, а не случайными цифрами."}},{"@type":"Question","name":"Как скачивать в 1 тап через «Поделиться»?","acceptedAnswer":{"@type":"Answer","text":"Отправьте боту команду /quick. Она настроит Быструю команду на iPhone, пункт в системном меню «Поделиться» на Android без Google Play или закладку в браузере на компьютере. После этого копировать ссылку не нужно."}},{"@type":"Question","name":"Что можно скачивать?","acceptedAnswer":{"@type":"Answer","text":"Свои публикации и материалы, на которые у вас есть права или разрешение автора. Чужие видео, фото и музыка защищены авторским правом: прежде чем публиковать их у себя, спросите правообладателя."}}]},{"@type":"ItemList","@id":"https://insta.kirniy.dev/#guides","name":"Инструкции по площадкам","itemListElement":[{"@type":"ListItem","position":1,"name":"Скачать рилс и видео из Инстаграма в Telegram","url":"https://insta.kirniy.dev/instagram/"},{"@type":"ListItem","position":2,"name":"Скачать фото и карусель из Инстаграма","url":"https://insta.kirniy.dev/instagram-photo/"},{"@type":"ListItem","position":3,"name":"Скачать видео из ТикТок без водяного знака","url":"https://insta.kirniy.dev/tiktok/"},{"@type":"ListItem","position":4,"name":"Скачать Shorts и видео с YouTube в Telegram","url":"https://insta.kirniy.dev/youtube/"},{"@type":"ListItem","position":5,"name":"Скачать видео и фото с Пинтерест","url":"https://insta.kirniy.dev/pinterest/"},{"@type":"ListItem","position":6,"name":"Скачать видео из X (Твиттер) и Threads","url":"https://insta.kirniy.dev/threads-x/"},{"@type":"ListItem","position":7,"name":"Звук из видео в mp3: Reels, ТикТок, YouTube","url":"https://insta.kirniy.dev/mp3/"},{"@type":"ListItem","position":8,"name":"Скачивание в 1 тап через меню «Поделиться»","url":"https://insta.kirniy.dev/quick-share/"}]}]}</script>
 </head>
 <body>
+  <a class="skip-link" href="#demo">К примеру</a>
   <div class="ambient-wash" aria-hidden="true"></div>
 
   <header class="site-header" id="siteHeader">
     <div class="bleed header-inner">
       <a class="brand-wordmark" href="#top" aria-label="Instasaver • VOXO">
-        <img class="brand-icon" src="assets/icon-512.png" alt="" width="28" height="28" />
+        <img class="brand-icon" src="assets/icon-96.png" alt="" width="28" height="28" />
         <span>Instasaver · VOXO</span>
       </a>
       <nav class="site-nav" aria-label="Основная навигация">
         <a href="#demo">Пример</a>
         <a href="#gallery">Форматы</a>
         <a href="#quick-share">В 1 тап</a>
-        <a href="#details">Подробности</a>
+        <a href="#guides">Инструкции</a>
+        <a href="#details">Вопросы</a>
       </nav>
-      <a class="nav-link-bot" href="https://t.me/instasaver_kirniy_bot?start=site_main" target="_blank" rel="noopener">
-        @instasaver_kirniy_bot
-      </a>
+      <a class="nav-link-bot" href="https://t.me/instasaver_kirniy_bot?start=site_main" target="_blank" rel="noopener">@instasaver_kirniy_bot</a>
     </div>
   </header>
 
   <main id="top">
     <section class="hero-cinema">
       <div class="hero-cinema-bg" aria-hidden="true">
-        <img src="assets/reel-tokyo.jpg" alt="" fetchpriority="high" decoding="async" />
+        <img src="assets/hero-tokyo.webp" alt="" width="900" height="584" fetchpriority="high" decoding="async" />
       </div>
       <div class="bleed hero-cinema-inner">
+        <p class="hero-eyebrow">Бесплатный бот в Telegram</p>
         <h1 class="hero-title">Скачай Reels, TikTok и YouTube без мусора</h1>
         <p class="hero-sub">
-          Чистое видео без рекламной подписи, оригинал файлом, ZIP-архив карусели и звук mp3 в один клик.
+          Чистое видео без рекламной подписи, оригинал файлом, ZIP&#8209;архив карусели и звук mp3 в один клик.
         </p>
         <div class="hero-action">
           <a class="btn-primary" href="https://t.me/instasaver_kirniy_bot?start=site_main" target="_blank" rel="noopener">
-            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4 0 1.7l4.6 1.5 1.8 5.5c.2.7 1.1.8 1.6.3l2.6-2.5 4.9 3.6c.7.5 1.6.1 1.8-.7l2.9-15.4c.2-.9-.7-1.6-1.9-1.1zM9.6 14.3l8.1-5.1-6.5 6.4-.3 2.8-1.3-4.1z" fill="currentColor"/>
-            </svg>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4 0 1.7l4.6 1.5 1.8 5.5c.2.7 1.1.8 1.6.3l2.6-2.5 4.9 3.6c.7.5 1.6.1 1.8-.7l2.9-15.4c.2-.9-.7-1.6-1.9-1.1zM9.6 14.3l8.1-5.1-6.5 6.4-.3 2.8-1.3-4.1z" fill="currentColor"/></svg>
             <span>Открыть @instasaver_kirniy_bot</span>
           </a>
-          <a class="btn-ghost-hero" href="#demo">Посмотреть пример ↓</a>
+          <a class="btn-ghost-hero" href="#demo">Посмотреть пример <span class="arrow" aria-hidden="true">↓</span></a>
         </div>
+        <ul class="hero-platforms" aria-label="Поддерживаемые площадки">
+          <li>Instagram</li><li>TikTok</li><li>YouTube</li><li>Pinterest</li><li>X</li><li>Threads</li>
+        </ul>
       </div>
     </section>
 
-    <section class="section demo-section" id="demo" aria-label="Интерактивный пример ответа бота">
+    <section class="section demo-section" id="demo" aria-labelledby="demoTitle">
       <div class="bleed demo-head">
-        <h2>Посмотрите, как бот отвечает в чате</h2>
-        <p class="section-desc">Переключайте площадки и режимы — видео всегда приходит чистым, без чужих подписей.</p>
+        <h2 id="demoTitle">Посмотрите, как бот отвечает в чате</h2>
+        <p class="section-desc">Переключайте площадки и режимы. Видео всегда приходит чистым, без чужих подписей.</p>
       </div>
 
       <div class="workbench">
         <div class="workbench-stage">
           <div class="tg-chat-frame">
             <div class="tg-chat-top">
-              <img src="assets/icon-512.png" alt="Instasaver" width="36" height="36" />
+              <img src="assets/icon-96.png" alt="" width="36" height="36" loading="lazy" decoding="async" />
               <div>
                 <div class="tg-chat-title">Instasaver • VOXO</div>
                 <div class="tg-chat-sub">бот · без рекламы и подписок</div>
               </div>
               <span class="tg-chat-speed" id="demoSpeed">~0.4 сек</span>
             </div>
-            <div class="tg-chat-body" id="demoChatBody"></div>
+            <div class="tg-chat-body" id="demoChatBody" aria-live="polite"></div>
           </div>
         </div>
 
         <div class="workbench-controls">
           <div class="control-block">
-            <span class="control-label">Площадка</span>
-            <div class="seg-grid-2" role="radiogroup" aria-label="Примеры ссылок">
+            <span class="control-label" id="lblSample">Площадка</span>
+            <div class="seg-grid-2" role="radiogroup" aria-labelledby="lblSample">
               <button type="button" class="seg-item is-active" data-sample="reels" role="radio" aria-checked="true">Instagram Reels</button>
               <button type="button" class="seg-item" data-sample="tiktok" role="radio" aria-checked="false">TikTok HD</button>
               <button type="button" class="seg-item" data-sample="carousel" role="radio" aria-checked="false">Pinterest / Карусель</button>
@@ -143,8 +115,8 @@
           </div>
 
           <div class="control-block">
-            <span class="control-label">Режим (/settings)</span>
-            <div class="seg-grid-4" role="radiogroup" aria-label="Режим ответа">
+            <span class="control-label" id="lblMode">Режим (/settings)</span>
+            <div class="seg-grid-4" role="radiogroup" aria-labelledby="lblMode">
               <button type="button" class="seg-item is-active" data-mode="video" role="radio" aria-checked="true">Видео</button>
               <button type="button" class="seg-item" data-mode="document" role="radio" aria-checked="false">Оригинал</button>
               <button type="button" class="seg-item" data-mode="zip" role="radio" aria-checked="false">ZIP</button>
@@ -152,12 +124,10 @@
             </div>
           </div>
 
-          <div class="mode-explain" id="modeExplain"></div>
+          <div class="mode-explain" id="modeExplain"><strong>Видео:</strong> просмотр в чате и непережатый оригинал файлом.</div>
 
           <div class="control-footer">
-            <a class="btn-primary btn-full" href="https://t.me/instasaver_kirniy_bot?start=site_demo" target="_blank" rel="noopener">
-              Проверить на своей ссылке
-            </a>
+            <a class="btn-primary btn-full" href="https://t.me/instasaver_kirniy_bot?start=site_demo" target="_blank" rel="noopener">Проверить на своей ссылке</a>
           </div>
         </div>
       </div>
@@ -166,27 +136,27 @@
     <section class="section gallery-section" id="gallery">
       <div class="bleed">
         <div class="section-head">
-          <h2>Всё приходит чистым — без чужих подписей</h2>
+          <h2>Всё приходит чистым, без чужих подписей</h2>
           <p class="section-desc">
-            Одно окно для Reels, TikTok, Pinterest, YouTube, X и Threads. До 5 ссылок за раз.
+            Одно окно для рилс из Инстаграма, ТикТок, Пинтерест, YouTube Shorts, X и Threads. До 5 ссылок за раз.
           </p>
         </div>
 
         <div class="visual-grid">
           <figure class="visual-card">
             <div class="visual-media">
-              <img src="assets/reel-tokyo.jpg" alt="Instagram Reels в оригинале" loading="lazy" />
-              <span class="visual-chip">Instagram · 20 слайдов</span>
+              <img src="assets/card-reels.webp" alt="Пример: рилс из Инстаграма, скачанный в оригинале" width="640" height="416" loading="lazy" decoding="async" />
+              <span class="visual-chip">До 20 слайдов</span>
             </div>
             <figcaption>
               <strong>Reels и карусели</strong>
-              <span>Чистое видео + файл по автору</span>
+              <span>Чистое видео и файл по автору</span>
             </figcaption>
           </figure>
 
           <figure class="visual-card">
             <div class="visual-media">
-              <img src="assets/tiktok-skate.jpg" alt="TikTok HD без водяного знака" loading="lazy" />
+              <img src="assets/card-tiktok.webp" alt="Пример: видео из ТикТок в HD без водяного знака" width="640" height="800" loading="lazy" decoding="async" />
               <span class="visual-chip">TikTok · HD</span>
             </div>
             <figcaption>
@@ -197,7 +167,7 @@
 
           <figure class="visual-card">
             <div class="visual-media">
-              <img src="assets/pinterest-interior.jpg" alt="Pinterest и архив ZIP" loading="lazy" />
+              <img src="assets/card-pinterest.webp" alt="Пример: подборка с Пинтерест в ZIP-архиве" width="640" height="338" loading="lazy" decoding="async" />
               <span class="visual-chip">ZIP + caption.txt</span>
             </div>
             <figcaption>
@@ -208,7 +178,7 @@
 
           <figure class="visual-card">
             <div class="visual-media">
-              <img src="assets/youtube-studio.jpg" alt="YouTube Shorts и звук mp3" loading="lazy" />
+              <img src="assets/card-youtube.webp" alt="Пример: YouTube Shorts и звук в mp3" width="640" height="427" loading="lazy" decoding="async" />
               <span class="visual-chip">Звук mp3</span>
             </div>
             <figcaption>
@@ -246,73 +216,100 @@
             <p>Один клик на странице ролика в браузере.</p>
           </div>
         </div>
+        <p class="quick-more"><a href="quick-share/">Как настроить /quick по шагам</a></p>
+      </div>
+    </section>
+
+    <section class="section guides-section" id="guides">
+      <div class="bleed">
+        <div class="section-head">
+          <h2>Инструкции по площадкам</h2>
+          <p class="section-desc">Короткие разборы по шагам: что нажать и что придёт в ответ.</p>
+        </div>
+        <ul class="guide-grid">
+          <li><a class="guide-card" href="instagram/"><strong>Рилс и видео из Инстаграма</strong><span>Reels и посты без рекламной подписи</span></a></li>
+          <li><a class="guide-card" href="instagram-photo/"><strong>Фото и карусели из Инстаграма</strong><span>До 20 слайдов альбомом или ZIP</span></a></li>
+          <li><a class="guide-card" href="tiktok/"><strong>Видео из ТикТок</strong><span>HD без водяного знака и слайдшоу</span></a></li>
+          <li><a class="guide-card" href="youtube/"><strong>YouTube и Shorts</strong><span>Видео в чате, оригинал и mp3</span></a></li>
+          <li><a class="guide-card" href="pinterest/"><strong>Видео и фото с Пинтерест</strong><span>Пины, GIF и картинки в исходном качестве</span></a></li>
+          <li><a class="guide-card" href="threads-x/"><strong>Видео из X и Threads</strong><span>Видео, GIF и треды с картинками</span></a></li>
+          <li><a class="guide-card" href="mp3/"><strong>Звук из видео в mp3</strong><span>Reels, ТикТок и YouTube с тегами</span></a></li>
+          <li><a class="guide-card" href="quick-share/"><strong>Скачивание в 1 тап</strong><span>Настройка /quick для телефона и ПК</span></a></li>
+        </ul>
       </div>
     </section>
 
     <section class="section details-section" id="details">
       <div class="bleed faq-layout">
         <div class="faq-head">
-          <h2>Подробности и ответы</h2>
+          <h2>Вопросы и ответы</h2>
           <p class="section-desc">
-            Нажмите, если нужны детали по площадкам, форматам или инструкциям.
+            Коротко о площадках, форматах, режимах и о том, что можно скачивать.
           </p>
         </div>
 
         <div class="faq-list">
-          <details class="faq-item">
-            <summary>Все поддерживаемые площадки (1800+ сайтов)</summary>
-            <p>Instagram (Reels, посты, фото и смешанные карусели до 20 слайдов), TikTok (HD без водяного знака и фото-слайдшоу), YouTube и Shorts, Pinterest, X/Twitter (видео, GIF, треды и цитаты), Threads, VK, Reddit и более 1800 других сайтов. Повторные ссылки отдаются мгновенно из кэша.</p>
+          <details class="faq-item" open>
+            <summary>Как скачать рилс или видео из Инстаграма в Телеграм?</summary>
+            <p>Скопируйте ссылку на Reels или пост и отправьте её боту <a href="https://t.me/instasaver_kirniy_bot?start=site_faq" target="_blank" rel="noopener">@instasaver_kirniy_bot</a>. Через пару секунд он пришлёт видео без рекламной подписи, оригинал файлом и карточку с текстом поста. В одном сообщении можно отправить до 5 ссылок.</p>
           </details>
           <details class="faq-item">
-            <summary>Как работают 4 режима: Видео, Оригинал, ZIP и Звук</summary>
-            <p><strong>Видео</strong> — просмотр в чате + непережатый оригинал файлом. <strong>Оригинал</strong> — только исходный файл документом. <strong>ZIP</strong> — вся карусель + <code>caption.txt</code> в одном архиве. <strong>Звук</strong> — чистый <code>mp3</code> с заполненными тегами автора и трека.</p>
+            <summary>С каких сайтов бот скачивает видео и фото?</summary>
+            <p>Instagram (Reels, посты, фото и смешанные карусели до 20 слайдов), TikTok (HD без водяного знака и фото-слайдшоу), YouTube и Shorts, Pinterest, X/Twitter (видео, GIF, треды и цитаты), Threads, VK, Reddit и ещё более 1800 сайтов. Повторные ссылки отдаются мгновенно из кэша.</p>
           </details>
           <details class="faq-item">
-            <summary>Чем отличается от обычных ботов-качалок</summary>
-            <p>Видео приходит без рекламного хвоста «Скачано в @...» — можно сразу пересылать. Файлы называются по автору и посту, а не случайными цифрами. Текст поста и кнопка «Звук mp3» приходят отдельной карточкой. Спам-рассылок в личку нет.</p>
+            <summary>Бот бесплатный?</summary>
+            <p>Да, бот бесплатный. Подписка не нужна, рекламных подписей под видео нет, спам-рассылок в личку тоже.</p>
           </details>
           <details class="faq-item">
-            <summary>Как скачать за 3 шага</summary>
-            <p>1) Скопируйте ссылку (или нажмите «Поделиться» через <code>/quick</code>). 2) Отправьте до 5 ссылок в <code>@instasaver_kirniy_bot</code>. 3) Получите чистое видео, оригинал и карточку поста за пару секунд.</p>
+            <summary>Чем отличаются режимы «Видео», «Оригинал», «ZIP» и «Звук»?</summary>
+            <p>Режим определяет, в каком виде приходит ответ, и переключается командой <code>/settings</code>. «Видео»: просмотр в чате и непережатый оригинал файлом. «Оригинал»: только исходный файл документом. «ZIP»: вся карусель и <code>caption.txt</code> одним архивом. «Звук»: <code>mp3</code> с заполненными тегами автора и трека.</p>
           </details>
           <details class="faq-item">
-            <summary>Пошаговые инструкции по каждой соцсети</summary>
-            <div class="compact-links">
-              <a href="instagram/">Instagram Reels и карусели</a>
-              <a href="tiktok/">TikTok без знака</a>
-              <a href="youtube/">YouTube и mp3</a>
-              <a href="pinterest/">Pinterest</a>
-              <a href="threads-x/">X и Threads</a>
-              <a href="quick-share/">Настройка /quick</a>
-            </div>
+            <summary>Почему видео приходит без подписи?</summary>
+            <p>Чтобы его можно было сразу переслать в любой чат без рекламного хвоста «Скачано в @...». Текст поста, автор и кнопка «Звук mp3» приходят отдельной карточкой. Файлы называются по автору и посту, а не случайными цифрами.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Как скачивать в 1 тап через «Поделиться»?</summary>
+            <p>Отправьте боту команду <code>/quick</code>. Она настроит Быструю команду на iPhone, пункт в системном меню «Поделиться» на Android без Google Play или закладку в браузере на компьютере. После этого копировать ссылку не нужно.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Что можно скачивать?</summary>
+            <p>Свои публикации и материалы, на которые у вас есть права или разрешение автора. Чужие видео, фото и музыка защищены авторским правом: прежде чем публиковать их у себя, спросите правообладателя.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <section class="closing">
+    <section class="closing" id="start">
       <div class="bleed closing-inner">
         <h2>Отправьте первую ссылку</h2>
+        <p class="section-desc">Бесплатно и без подписки. Ответ приходит за пару секунд.</p>
         <a class="btn-primary btn-large" href="https://t.me/instasaver_kirniy_bot?start=site_cta" target="_blank" rel="noopener">
-          Открыть @instasaver_kirniy_bot
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4 0 1.7l4.6 1.5 1.8 5.5c.2.7 1.1.8 1.6.3l2.6-2.5 4.9 3.6c.7.5 1.6.1 1.8-.7l2.9-15.4c.2-.9-.7-1.6-1.9-1.1zM9.6 14.3l8.1-5.1-6.5 6.4-.3 2.8-1.3-4.1z" fill="currentColor"/></svg>
+          <span>Открыть @instasaver_kirniy_bot</span>
         </a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="bleed footer-inner">
-      <span class="footer-brand">Instasaver · VOXO</span>
-      <div class="footer-links">
-        <a href="https://t.me/instasaver_kirniy_bot?start=site_footer" target="_blank" rel="noopener">@instasaver_kirniy_bot</a>
-        <a href="https://kruzhki.kirniy.dev/" target="_blank" rel="noopener">Кружок из видео · VOXO</a>
+    <div class="bleed">
+      <div class="footer-inner">
+        <span class="footer-brand">Instasaver · VOXO</span>
+        <div class="footer-links">
+          <a href="https://t.me/instasaver_kirniy_bot?start=site_footer" target="_blank" rel="noopener">@instasaver_kirniy_bot</a>
+          <a href="https://kruzhki.kirniy.dev/" target="_blank" rel="noopener">Кружок из видео · VOXO</a>
+        </div>
       </div>
+      <p class="footer-note">Сохраняйте свои публикации и материалы, на которые у вас есть права или разрешение автора. Чужие видео, фото и музыка защищены авторским правом. Instagram и Threads принадлежат компании Meta, которая признана в России экстремистской организацией и запрещена.</p>
     </div>
   </footer>
 
-  <div class="mobile-sticky-cta">
+  <div class="mobile-sticky-cta" id="stickyCta">
     <a class="btn-primary btn-full" href="https://t.me/instasaver_kirniy_bot?start=site_sticky" target="_blank" rel="noopener">
-      Открыть @instasaver_kirniy_bot
+      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4 0 1.7l4.6 1.5 1.8 5.5c.2.7 1.1.8 1.6.3l2.6-2.5 4.9 3.6c.7.5 1.6.1 1.8-.7l2.9-15.4c.2-.9-.7-1.6-1.9-1.1zM9.6 14.3l8.1-5.1-6.5 6.4-.3 2.8-1.3-4.1z" fill="currentColor"/></svg>
+      <span>Открыть @instasaver_kirniy_bot</span>
     </a>
   </div>
 

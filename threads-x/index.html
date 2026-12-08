@@ -1,31 +1,173 @@
 <!DOCTYPE html>
-<html lang="ru"><head>
-  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Скачать видео и фото из X (Twitter) и Threads | Instasaver • VOXO</title>
-  <meta name="description" content="Как быстро скачать видео, GIF, треды с картинками и посты из X/Twitter и Threads в Telegram." />
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Скачать видео из X (Твиттер) и Threads в Telegram | Instasaver • VOXO</title>
+  <meta name="description" content="Как скачать видео, GIF и фото из X (Твиттер) и Threads: отправьте ссылку на пост боту в Telegram. Медиа приходят без рекламных подписей, текст поста отдельно." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#060A14" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="canonical" href="https://insta.kirniy.dev/threads-x/" />
   <link rel="icon" type="image/png" href="../favicon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta property="og:site_name" content="Instasaver • VOXO" />
+  <meta property="og:url" content="https://insta.kirniy.dev/threads-x/" />
+  <meta property="og:title" content="Скачать видео из X (Твиттер) и Threads в Telegram | Instasaver • VOXO" />
+  <meta property="og:description" content="Как скачать видео, GIF и фото из X (Твиттер) и Threads: отправьте ссылку на пост боту в Telegram. Медиа приходят без рекламных подписей, текст поста отдельно." />
+  <meta property="og:image" content="https://insta.kirniy.dev/assets/og-cover.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Instasaver • VOXO: бот для скачивания видео и фото в Telegram" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Скачать видео из X (Твиттер) и Threads в Telegram | Instasaver • VOXO" />
+  <meta name="twitter:description" content="Как скачать видео, GIF и фото из X (Твиттер) и Threads: отправьте ссылку на пост боту в Telegram. Медиа приходят без рекламных подписей, текст поста отдельно." />
+  <meta name="twitter:image" content="https://insta.kirniy.dev/assets/og-cover.jpg" />
+  <meta name="twitter:image:alt" content="Instasaver • VOXO: бот для скачивания видео и фото в Telegram" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800&family=Onest:wght@400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../styles.css" />
-</head><body>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://insta.kirniy.dev/#org","name":"VOXO","url":"https://insta.kirniy.dev/","logo":"https://insta.kirniy.dev/assets/icon-512.png","sameAs":["https://t.me/instasaver_kirniy_bot"]},{"@type":"WebSite","@id":"https://insta.kirniy.dev/#website","name":"Instasaver • VOXO","alternateName":"Instasaver","url":"https://insta.kirniy.dev/","inLanguage":"ru","publisher":{"@id":"https://insta.kirniy.dev/#org"}},{"@type":"WebPage","@id":"https://insta.kirniy.dev/threads-x/#webpage","url":"https://insta.kirniy.dev/threads-x/","name":"Скачать видео из X (Твиттер) и Threads в Telegram | Instasaver • VOXO","description":"Как скачать видео, GIF и фото из X (Твиттер) и Threads: отправьте ссылку на пост боту в Telegram. Медиа приходят без рекламных подписей, текст поста отдельно.","inLanguage":"ru","isPartOf":{"@id":"https://insta.kirniy.dev/#website"},"about":{"@id":"https://insta.kirniy.dev/#app"},"breadcrumb":{"@id":"https://insta.kirniy.dev/threads-x/#breadcrumb"},"dateModified":"2026-12-08","primaryImageOfPage":"https://insta.kirniy.dev/assets/og-cover.jpg"},{"@type":"BreadcrumbList","@id":"https://insta.kirniy.dev/threads-x/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://insta.kirniy.dev/"},{"@type":"ListItem","position":2,"name":"Видео из X и Threads","item":"https://insta.kirniy.dev/threads-x/"}]},{"@type":"HowTo","@id":"https://insta.kirniy.dev/threads-x/#howto","name":"Как скачать видео из X и Threads","description":"Чтобы скачать видео из X или Threads, отправьте ссылку на пост боту @instasaver_kirniy_bot в Telegram. Он пришлёт видео, GIF или альбом фото без рекламных подписей, а текст поста положит в отдельную карточку.","inLanguage":"ru","image":"https://insta.kirniy.dev/assets/og-cover.jpg","tool":[{"@type":"HowToTool","name":"Telegram"},{"@type":"HowToTool","name":"Бот @instasaver_kirniy_bot"}],"step":[{"@type":"HowToStep","position":1,"name":"Скопируйте ссылку на пост или тред","text":"Поддерживаются x.com, twitter.com, t.co, threads.net и threads.com.","url":"https://insta.kirniy.dev/threads-x/#step-1"},{"@type":"HowToStep","position":2,"name":"Отправьте ссылку в @instasaver_kirniy_bot","text":"Бот разбирает пост за 200–400 мс и достаёт медиа даже из цитируемых твитов.","url":"https://insta.kirniy.dev/threads-x/#step-2"},{"@type":"HowToStep","position":3,"name":"Получите медиафайлы","text":"Видео, GIF и альбомы фото приходят без рекламных подписей.","url":"https://insta.kirniy.dev/threads-x/#step-3"},{"@type":"HowToStep","position":4,"name":"Текст поста лежит отдельно","text":"Автор, ссылка на оригинал и текст публикации собраны в карточке под медиа.","url":"https://insta.kirniy.dev/threads-x/#step-4"}]},{"@type":"FAQPage","@id":"https://insta.kirniy.dev/threads-x/#faq","inLanguage":"ru","mainEntity":[{"@type":"Question","name":"Как скачать видео из Твиттера (X)?","acceptedAnswer":{"@type":"Answer","text":"Скопируйте ссылку на пост с видео и отправьте её боту в Telegram. Подходят ссылки x.com, twitter.com и t.co."}},{"@type":"Question","name":"Можно ли скачать GIF из X?","acceptedAnswer":{"@type":"Answer","text":"Да. Бот скачивает видео, GIF и альбомы фото, в том числе из тредов и цитируемых твитов."}},{"@type":"Question","name":"Работает ли бот с Threads?","acceptedAnswer":{"@type":"Answer","text":"Да. Отправьте ссылку threads.net или threads.com, и бот пришлёт медиа из поста."}}]},{"@type":"SoftwareApplication","@id":"https://insta.kirniy.dev/#app","name":"Instasaver • VOXO","alternateName":"@instasaver_kirniy_bot","applicationCategory":"MultimediaApplication","operatingSystem":"Telegram: iOS, Android, macOS, Windows, Web","offers":{"@type":"Offer","price":"0","priceCurrency":"RUB"},"url":"https://insta.kirniy.dev/","installUrl":"https://t.me/instasaver_kirniy_bot","description":"Бесплатный Telegram-бот: отправьте ссылку на Instagram Reels, пост или карусель, TikTok, YouTube Shorts, Pinterest, X или Threads и получите видео или фото в чате."}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#content">К инструкции</a>
   <div class="ambient-wash" aria-hidden="true"></div>
-  <header class="site-header is-scrolled"><div class="bleed header-inner">
-    <a class="brand-wordmark" href="../"><img class="brand-icon" src="../assets/icon-512.png" alt="" width="28" height="28" /><span>Instasaver · VOXO</span></a>
-    <a class="nav-link-bot" href="https://t.me/instasaver_kirniy_bot?start=site_x" target="_blank" rel="noopener">@instasaver_kirniy_bot</a>
-  </div></header>
-  <main style="padding-top:108px">
-    <section class="section" style="padding-top:20px"><div class="bleed">
-      <p style="font-size:0.875rem;color:var(--muted);margin:0 0 16px"><a href="../">Главная</a> / Скачать видео и фото из X (Twitter) и Threads</p>
-      <h1 style="font-family:var(--font-display);font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.05;margin:0;max-width:19ch">Скачать видео и фото из X (Twitter) и Threads</h1>
-      <p class="section-desc" style="margin-bottom:28px">Как быстро скачать видео, GIF, треды с картинками и посты из X/Twitter и Threads в Telegram.</p>
-      <a class="btn-primary" href="https://t.me/instasaver_kirniy_bot?start=site_x" target="_blank" rel="noopener">Открыть @instasaver_kirniy_bot</a>
-      <div class="steps-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-top:44px">
-          <div class="step-card"><span class="step-num">01</span><h3>Скопируйте ссылку на пост или тред</h3><p>Поддерживаются x.com, twitter.com, t.co, threads.net и threads.com.</p></div>
-          <div class="step-card"><span class="step-num">02</span><h3>Отправьте в @instasaver_kirniy_bot</h3><p>Бот разбирает посты за ~200–400 мс и тянет даже медиа из цитируемых твитов.</p></div>
-          <div class="step-card"><span class="step-num">03</span><h3>Получите чистые медиафайлы</h3><p>Видео, GIF и альбомы фото приходят без рекламных подписей.</p></div>
-          <div class="step-card"><span class="step-num">04</span><h3>Текст поста — отдельной карточкой</h3><p>Автор, ссылка на оригинал и текст публикации удобно лежат в карточке под медиа.</p></div>
+
+  <header class="site-header is-scrolled" id="siteHeader" data-solid>
+    <div class="bleed header-inner">
+      <a class="brand-wordmark" href="../" aria-label="Instasaver • VOXO: на главную">
+        <img class="brand-icon" src="../assets/icon-96.png" alt="" width="28" height="28" />
+        <span>Instasaver · VOXO</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="../#demo">Пример</a>
+        <a href="../#guides">Инструкции</a>
+        <a href="../#details">Вопросы</a>
+      </nav>
+      <a class="nav-link-bot" href="https://t.me/instasaver_kirniy_bot?start=site_x" target="_blank" rel="noopener">@instasaver_kirniy_bot</a>
+    </div>
+  </header>
+
+  <main class="guide-main" id="content">
+    <section class="guide-hero">
+      <div class="bleed">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <ol>
+            <li><a href="../">Главная</a></li>
+            <li aria-current="page">Видео из X и Threads</li>
+          </ol>
+        </nav>
+        <h1 class="guide-title">Скачать видео из X (Твиттер) и Threads</h1>
+        <p class="guide-lead">Чтобы скачать видео из X или Threads, отправьте ссылку на пост боту <strong>@instasaver_kirniy_bot</strong> в Telegram. Он пришлёт видео, GIF или альбом фото без рекламных подписей, а текст поста положит в отдельную карточку.</p>
+        <div class="guide-cta">
+          <a class="btn-primary" href="https://t.me/instasaver_kirniy_bot?start=site_x" target="_blank" rel="noopener">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4 0 1.7l4.6 1.5 1.8 5.5c.2.7 1.1.8 1.6.3l2.6-2.5 4.9 3.6c.7.5 1.6.1 1.8-.7l2.9-15.4c.2-.9-.7-1.6-1.9-1.1zM9.6 14.3l8.1-5.1-6.5 6.4-.3 2.8-1.3-4.1z" fill="currentColor"/></svg>
+            <span>Открыть @instasaver_kirniy_bot</span>
+          </a>
+          <span class="guide-cta-note">Бесплатно, без подписки</span>
+        </div>
       </div>
-    </div></section>
+    </section>
+
+    <section class="guide-section alt">
+      <div class="bleed">
+        <h2>Как скачать видео из X и Threads: 4 шага</h2>
+        <ol class="steps-grid">
+          <li class="step-card" id="step-1"><h3>Скопируйте ссылку на пост или тред</h3><p>Поддерживаются x.com, twitter.com, t.co, threads.net и threads.com.</p></li>
+          <li class="step-card" id="step-2"><h3>Отправьте ссылку в @instasaver_kirniy_bot</h3><p>Бот разбирает пост за 200–400 мс и достаёт медиа даже из цитируемых твитов.</p></li>
+          <li class="step-card" id="step-3"><h3>Получите медиафайлы</h3><p>Видео, GIF и альбомы фото приходят без рекламных подписей.</p></li>
+          <li class="step-card" id="step-4"><h3>Текст поста лежит отдельно</h3><p>Автор, ссылка на оригинал и текст публикации собраны в карточке под медиа.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <div class="bleed">
+        <h2>Что придёт в ответ</h2>
+        <ul class="check-list">
+          <li><strong>Видео, GIF и альбомы фото</strong> без рекламных подписей.</li>
+          <li><strong>Медиа из тредов</strong> и цитируемых твитов.</li>
+          <li><strong>Карточка поста</strong> с автором, текстом и ссылкой на оригинал.</li>
+        </ul>
+        <p class="legal-note">Сохраняйте свои публикации и материалы, на которые у вас есть права или разрешение автора. Чужие видео, фото и музыка защищены авторским правом.</p>
+      </div>
+    </section>
+
+    <section class="guide-section alt">
+      <div class="bleed">
+        <h2>Частые вопросы</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Как скачать видео из Твиттера (X)?</summary>
+            <p>Скопируйте ссылку на пост с видео и отправьте её боту в Telegram. Подходят ссылки x.com, twitter.com и t.co.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Можно ли скачать GIF из X?</summary>
+            <p>Да. Бот скачивает видео, GIF и альбомы фото, в том числе из тредов и цитируемых твитов.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Работает ли бот с Threads?</summary>
+            <p>Да. Отправьте ссылку threads.net или threads.com, и бот пришлёт медиа из поста.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <div class="bleed">
+        <h2>Другие инструкции</h2>
+        <ul class="guide-grid">
+          <li><a class="guide-card" href="../instagram/"><strong>Рилс и видео из Инстаграма</strong><span>Reels и посты без рекламной подписи</span></a></li>
+          <li><a class="guide-card" href="../instagram-photo/"><strong>Фото и карусели из Инстаграма</strong><span>До 20 слайдов альбомом или ZIP</span></a></li>
+          <li><a class="guide-card" href="../tiktok/"><strong>Видео из ТикТок</strong><span>HD без водяного знака и слайдшоу</span></a></li>
+          <li><a class="guide-card" href="../youtube/"><strong>YouTube и Shorts</strong><span>Видео в чате, оригинал и mp3</span></a></li>
+          <li><a class="guide-card" href="../pinterest/"><strong>Видео и фото с Пинтерест</strong><span>Пины, GIF и картинки в исходном качестве</span></a></li>
+          <li><a class="guide-card" href="../mp3/"><strong>Звук из видео в mp3</strong><span>Reels, ТикТок и YouTube с тегами</span></a></li>
+          <li><a class="guide-card" href="../quick-share/"><strong>Скачивание в 1 тап</strong><span>Настройка /quick для телефона и ПК</span></a></li>
+          <li><a class="guide-card" href="../"><strong>Все возможности бота</strong><span>Главная страница с примером ответа</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="bleed closing-inner">
+        <h2>Отправьте первую ссылку</h2>
+        <p class="section-desc">Бесплатно и без подписки. Ответ приходит за пару секунд.</p>
+        <a class="btn-primary btn-large" href="https://t.me/instasaver_kirniy_bot?start=site_x" target="_blank" rel="noopener">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4 0 1.7l4.6 1.5 1.8 5.5c.2.7 1.1.8 1.6.3l2.6-2.5 4.9 3.6c.7.5 1.6.1 1.8-.7l2.9-15.4c.2-.9-.7-1.6-1.9-1.1zM9.6 14.3l8.1-5.1-6.5 6.4-.3 2.8-1.3-4.1z" fill="currentColor"/></svg>
+          <span>Открыть @instasaver_kirniy_bot</span>
+        </a>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="bleed footer-inner"><span class="footer-brand">Instasaver · VOXO</span><div class="footer-links"><a href="../">На главную</a><a href="https://t.me/instasaver_kirniy_bot?start=site_x" target="_blank" rel="noopener">@instasaver_kirniy_bot</a></div></div></footer>
-</body></html>
+
+  <footer class="site-footer">
+    <div class="bleed">
+      <div class="footer-inner">
+        <span class="footer-brand">Instasaver · VOXO</span>
+        <div class="footer-links">
+          <a href="../">Главная</a><a href="https://t.me/instasaver_kirniy_bot?start=site_x" target="_blank" rel="noopener">@instasaver_kirniy_bot</a>
+          <a href="https://kruzhki.kirniy.dev/" target="_blank" rel="noopener">Кружок из видео · VOXO</a>
+        </div>
+      </div>
+      <p class="footer-note">Сохраняйте свои публикации и материалы, на которые у вас есть права или разрешение автора. Чужие видео, фото и музыка защищены авторским правом. Instagram и Threads принадлежат компании Meta, которая признана в России экстремистской организацией и запрещена.</p>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-cta" id="stickyCta">
+    <a class="btn-primary btn-full" href="https://t.me/instasaver_kirniy_bot?start=site_x" target="_blank" rel="noopener">
+      <svg class="btn-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21.2 4.6L2.9 11.7c-.8.3-.8 1.4 0 1.7l4.6 1.5 1.8 5.5c.2.7 1.1.8 1.6.3l2.6-2.5 4.9 3.6c.7.5 1.6.1 1.8-.7l2.9-15.4c.2-.9-.7-1.6-1.9-1.1zM9.6 14.3l8.1-5.1-6.5 6.4-.3 2.8-1.3-4.1z" fill="currentColor"/></svg>
+      <span>Открыть @instasaver_kirniy_bot</span>
+    </a>
+  </div>
+
+  <script src="../app.js" defer></script>
+</body>
+</html>
